@@ -1,0 +1,263 @@
+*{    margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .body{
+        }
+.parent{
+    margin-top: 50px;
+    width: 80%;
+    margin-left:10%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows:minmax(300px,auto) ;
+    grid-gap:5px ;
+    
+}
+
+.div1 {
+    /* background-color: burlywood; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,150px);
+    grid-gap: 5px 5px;  
+}
+.img1{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    background-image:url(../imges/6.jpeg);
+    background-size: 100% 100%;
+    grid-column: 1/4;
+        
+}
+.t1{
+    color: rgb(218, 174, 117);
+    text-align: center;
+    margin-top: 70px;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+
+}
+
+.img2{
+     display: grid;
+     background-image: url(../imges/2.jpeg);
+     background-size: 100% 100%;
+     grid-gap: 5px 5px;
+}
+.img3{
+    display: grid;
+    background-image: url(../imges/3.jpeg);
+    background-size: 100% 100%;
+    grid-gap: 5px 5px;
+}
+.img4{
+    display: grid;
+    background-image: url(../imges/4.jpeg);
+    background-size: 100% 100%;
+}
+
+.div2{
+    /* background-color: burlywood; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,150px);
+    grid-gap: 5px 5px;  
+}
+.img5{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    background-image: url(../imges/m1\ \(5\).jpeg);
+    background-size: 100% 100%;
+    grid-row: 1/3;
+    
+    
+}
+.img6{
+     display: grid;
+     background-image: url(../imges/m2.jpeg);
+     background-size: 100% 100%;
+     grid-gap: 5px 5px;
+}
+.img7{
+    display: grid;
+    background-image: url(../imges/m3.jpeg);
+    background-size: 100% 100%;
+    grid-gap: 5px 5px;
+}
+.img8{
+    display: grid;
+    background-image: url(../imges/m4.jpeg);
+    background-size: 100% 100%;
+}
+.img9{
+    display: grid;
+    background-image: url(../imges/m5.jpeg);
+    background-size: 100% 100%;
+}
+.div3{
+    /* background-color: burlywood; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,150px);
+    grid-gap: 5px 5px;  
+}
+.img10{
+   display: grid;
+   grid-template-columns: 1fr;
+   grid-template-rows: 1fr;
+   background-image: url(../imges/c4.jpeg);
+   background-size: 100% 100%;
+   grid-column: 1/3;
+   grid-row: 1/3;
+   
+   
+}
+.img11{
+    display: grid;
+    background-image: url(../imges/c3.jpeg);
+    background-size: 100% 100%;
+    grid-gap: 5px 5px;
+}
+.img12{
+   display: grid;
+   background-image: url(../imges/c2.jpeg);
+   background-size: 100% 100%;
+   grid-gap: 5px 5px;
+}
+.div4{
+    /* background-color: burlywood; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,150px);
+    grid-gap: 5px 5px;  
+}
+.img13{
+   display: grid;
+   background-image: url(../imges/e1.jpeg);
+   background-size: 100% 100%;
+   grid-column: 1/4;
+}
+.img14{
+    display: grid;
+    background-image: url(../imges/e4.jpeg);
+    background-size: 100% 100%;
+    grid-gap: 5px 5px;
+    grid-column: 1/3;
+}
+.img15{
+   display: grid;
+   background-image: url(../imges/e3\ \(1\).jpeg);
+   background-size: 100% 100%;
+   grid-gap: 5px 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
